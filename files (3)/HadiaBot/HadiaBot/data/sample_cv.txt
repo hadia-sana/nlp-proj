@@ -1,0 +1,37 @@
+HADIA — SOFTWARE ENGINEERING STUDENT
+
+[REPLACE THIS FILE WITH YOUR REAL CV/PORTFOLIO DATA]
+You can delete this file once you add your own .pdf, .docx, or .txt files to the /data folder.
+
+CONTACT
+Email: your.email@example.com
+LinkedIn: linkedin.com/in/yourprofile
+GitHub: github.com/yourusername
+
+EDUCATION
+BS Software Engineering, University of Management and Technology (UMT), Lahore
+Currently in 4th semester
+
+SKILLS
+- Programming: Python, SQL, C++
+- Frameworks/Tools: Streamlit, PyQt5, FAISS, SQL Server
+- AI/NLP: Retrieval-Augmented Generation, prompt engineering, NLP pipelines
+- Databases: SQL Server, SQLite, MySQL
+
+PROJECTS
+1. Hunger Eats — A food and hotel ordering platform built on SQL Server, featuring
+   AI-powered ordering, voice-to-text NLP, a price bargaining engine, 3D food visuals,
+   and Pakistan-native payment integrations (JazzCash, EasyPaisa).
+
+2. LegacySecure Bank — A PyQt5 banking application refactored across three versions
+   (Good/Better/Best) demonstrating SOLID principles, design patterns, SQLite with
+   atomic transactions, and threading safety.
+
+3. ProLink — A Pakistani professional networking and freelance platform; contributed
+   the project Planning phase (WBS, Gantt chart, risk register).
+
+EXPERIENCE
+[Add your internships, freelance work, or relevant experience here]
+
+CERTIFICATIONS
+[Add any certifications here]
